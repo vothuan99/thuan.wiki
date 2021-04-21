@@ -1,0 +1,1 @@
+![](https://github.com/vothuan99/thuan/blob/master/wiki_%20images/6.PNG)
